@@ -1,0 +1,268 @@
+/* ==========================
+   HERO SECTION
+========================== */
+
+.hero-section {
+    
+    position: relative;
+    min-height: 100vh;
+
+    background: linear-gradient(
+        135deg,
+        #0f172a,
+        #111827,
+        #1e293b
+    );
+
+    overflow: hidden;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 40px;
+}
+
+/* ==========================
+   CONTENT
+========================== */
+
+.hero-content {
+
+    text-align: center;
+    max-width: 900px;
+
+    z-index: 2;
+}
+
+.hero-badge {
+
+    display: inline-block;
+
+    padding: 12px 20px;
+
+    background: rgba(255,255,255,0.08);
+
+    border: 1px solid rgba(255,255,255,0.15);
+
+    color: white;
+
+    border-radius: 50px;
+
+    margin-bottom: 25px;
+
+    backdrop-filter: blur(10px);
+}
+
+.hero-title {
+
+    color: white;
+
+    font-size: 4.5rem;
+
+    font-weight: 800;
+
+    line-height: 1.2;
+
+    margin-bottom: 20px;
+}
+
+/* Gradient Animated Text */
+
+.gradient-text {
+
+    background: linear-gradient(
+        90deg,
+        #8b5cf6,
+        #06b6d4,
+        #8b5cf6
+    );
+
+    background-size: 300%;
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    animation: gradientMove 5s infinite linear;
+}
+
+@keyframes gradientMove {
+
+    0%{
+        background-position:0%;
+    }
+
+    100%{
+        background-position:300%;
+    }
+
+}
+
+.hero-description {
+
+    color: #cbd5e1;
+
+    font-size: 1.2rem;
+
+    line-height: 1.8;
+
+    margin-bottom: 40px;
+}
+
+/* ==========================
+   BUTTONS
+========================== */
+
+.hero-buttons {
+
+    display: flex;
+
+    justify-content: center;
+
+    gap: 20px;
+
+    flex-wrap: wrap;
+}
+
+.hero-btn-primary {
+
+    background: linear-gradient(
+        90deg,
+        #8b5cf6,
+        #06b6d4
+    );
+
+    border: none;
+
+    color: white;
+
+    padding: 12px 30px;
+
+    border-radius: 30px;
+
+    transition: 0.4s;
+}
+
+.hero-btn-primary:hover {
+
+    transform: translateY(-4px);
+}
+
+.hero-btn-secondary {
+
+    border: 2px solid #8b5cf6;
+
+    color: white;
+
+    background: transparent;
+
+    padding: 12px 30px;
+
+    border-radius: 30px;
+
+    transition: 0.4s;
+}
+
+.hero-btn-secondary:hover {
+
+    background: #e6e4eb;
+}
+
+/* ==========================
+   FLOATING CIRCLES
+========================== */
+
+.circle {
+
+    position: absolute;
+
+    border-radius: 50%;
+
+    filter: blur(60px);
+
+    opacity: 0.4;
+}
+
+.circle1 {
+
+    width: 250px;
+    height: 250px;
+
+    background: #8b5cf6;
+
+    top: 10%;
+    left: 10%;
+
+    animation: float1 8s infinite ease-in-out;
+}
+
+.circle2 {
+
+    width: 300px;
+    height: 300px;
+
+    background: #06b6d4;
+
+    right: 10%;
+    bottom: 10%;
+
+    animation: float2 10s infinite ease-in-out;
+}
+
+.circle3 {
+
+    width: 200px;
+    height: 200px;
+
+    background: #9333ea;
+
+    top: 50%;
+    left: 60%;
+
+    animation: float3 12s infinite ease-in-out;
+}
+
+@keyframes float1 {
+
+    50%{
+        transform:
+        translateY(-40px)
+        translateX(20px);
+    }
+}
+
+@keyframes float2 {
+
+    50%{
+        transform:
+        translateY(50px)
+        translateX(-20px);
+    }
+}
+
+@keyframes float3 {
+
+    50%{
+        transform:
+        translateY(-30px)
+        translateX(30px);
+    }
+}
+
+/* ==========================
+   RESPONSIVE
+========================== */
+
+@media(max-width:768px){
+
+    .hero-title{
+
+        font-size:2.8rem;
+    }
+
+    .hero-description{
+
+        font-size:1rem;
+    }
+
+}

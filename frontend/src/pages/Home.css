@@ -1,0 +1,280 @@
+
+/* =========================================
+   HOME BLOG SECTION
+========================================= */
+
+.home-blog-section {
+    background: #f8f9fc;
+}
+
+/* Blog Count */
+
+.blog-count {
+    background: #e9efff;
+    color: #3159c9;
+    padding: 9px 16px;
+    border-radius: 25px;
+    font-size: 14px;
+    font-weight: 600;
+    white-space: nowrap;
+}
+
+/* =========================================
+   SEARCH AND FILTER
+========================================= */
+
+.home-filter-card {
+    border-radius: 14px;
+}
+
+.home-search-box {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    border: 1px solid #dee2e6;
+    border-radius: 9px;
+    padding: 0 13px;
+    background: #fff;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+.home-search-box:focus-within {
+    border-color: #667eea;
+    box-shadow: 0 0 0 3px rgba(102, 126, 234, 0.12);
+}
+
+.home-search-box > i {
+    color: #667eea;
+    font-size: 18px;
+}
+
+.home-search-box .form-control {
+    border: none;
+    box-shadow: none;
+    padding: 12px 0;
+}
+
+.search-clear-btn {
+    border: none;
+    background: transparent;
+    color: #777;
+    font-size: 18px;
+    cursor: pointer;
+}
+
+.home-category-select {
+    padding: 12px;
+    border-radius: 9px;
+    cursor: pointer;
+}
+
+/* =========================================
+   BLOG CARDS
+========================================= */
+
+.home-blog-card {
+    border-radius: 14px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-blog-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, 0.10) !important;
+}
+
+.home-blog-image {
+    width: 100%;
+    height: 210px;
+    object-fit: cover;
+    transition: transform 0.4s ease;
+}
+
+.home-blog-card:hover .home-blog-image {
+    transform: scale(1.04);
+}
+
+.home-blog-placeholder {
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    color: white;
+    font-size: 55px;
+}
+
+.home-blog-title {
+    font-weight: 700;
+    line-height: 1.4;
+}
+
+.home-blog-description {
+    line-height: 1.7;
+    flex-grow: 1;
+}
+
+/* =========================================
+   EMPTY STATE
+========================================= */
+
+.home-empty-state {
+    background: white;
+    border-radius: 14px;
+    padding: 35px 15px;
+}
+
+/*
+============================================
+BLOG PAGINATION STYLING
+============================================
+*/
+
+.home-blog-section .pagination {
+    gap: 8px;
+}
+
+.home-blog-section .pagination .page-link {
+    min-width: 42px;
+    height: 42px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #dee2e6;
+    border-radius: 8px;
+    color: #0d6efd;
+    font-weight: 600;
+    background-color: #ffffff;
+    transition: all 0.3s ease;
+}
+
+.home-blog-section .pagination .page-link:hover {
+    background-color: #0d6efd;
+    color: #ffffff;
+    border-color: #0d6efd;
+}
+
+.home-blog-section .pagination .page-item.active .page-link {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+    color: #ffffff;
+}
+
+.home-blog-section .pagination .page-item.disabled .page-link {
+    background-color: #f1f3f5;
+    color: #adb5bd;
+    cursor: not-allowed;
+}
+
+.home-blog-section .pagination .page-link:focus {
+    box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+
+/*
+============================================
+FEATURED BLOGS SECTION
+============================================
+*/
+
+/* Featured Blog Card */
+
+.home-featured-card {
+    border-radius: 16px;
+    overflow: hidden;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.home-featured-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Featured Blog Image */
+
+.home-featured-image {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Placeholder When Image Is Missing */
+
+.home-featured-placeholder {
+    width: 100%;
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e0e7ff, #dbeafe);
+    color: #0d6efd;
+    font-size: 55px;
+}
+
+/* Featured Card Title */
+
+.home-featured-card .card-title {
+    line-height: 1.5;
+    min-height: 48px;
+}
+
+/* Featured Card Description */
+
+.home-featured-card .card-body p {
+    line-height: 1.7;
+}
+
+/* Mobile Responsive */
+
+@media (max-width: 576px) {
+
+    .home-featured-image,
+    .home-featured-placeholder {
+        height: 190px;
+    }
+
+    .home-featured-card:hover {
+        transform: translateY(-3px);
+    }
+
+}
+
+
+
+
+/* Mobile Responsive Pagination */
+
+@media (max-width: 576px) {
+    .home-blog-section .pagination {
+        gap: 5px;
+    }
+
+    .home-blog-section .pagination .page-link {
+        min-width: 36px;
+        height: 38px;
+        font-size: 13px;
+        padding: 6px 10px;
+    }
+}
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 768px) {
+
+    .home-blog-section {
+        padding-left: 16px !important;
+        padding-right: 16px !important;
+    }
+
+    .home-search-box .form-control {
+        font-size: 14px;
+    }
+
+    .home-blog-image,
+    .home-blog-placeholder {
+        height: 190px;
+    }
+
+}

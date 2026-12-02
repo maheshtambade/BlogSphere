@@ -1,0 +1,49 @@
+/*
+============================================
+BLOG DETAILS PAGE
+============================================
+*/
+
+/* Main blog content styling */
+.blog-details-content {
+    font-size: 17px;
+    line-height: 1.9;
+    color: #343a40;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    text-align: justify;
+}
+
+/* Blog title styling */
+.blog-details-content h2,
+.blog-details-content h3 {
+    color: #212529;
+    margin-top: 28px;
+    margin-bottom: 15px;
+}
+
+/* Improve readability on mobile devices */
+@media (max-width: 576px) {
+
+    .blog-details-content {
+        font-size: 16px;
+        line-height: 1.8;
+        text-align: left;
+    }
+
+}
+
+/* Related blog image placeholder */
+.related-blog-placeholder {
+    height: 160px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #e0e7ff, #dbeafe);
+    font-size: 45px;
+}
+
+/* Related blog cards */
+.related-blog-placeholder + .card-body {
+    padding: 20px;
+}

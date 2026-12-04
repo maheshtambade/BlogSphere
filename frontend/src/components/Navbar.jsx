@@ -135,6 +135,26 @@ useEffect(() => {
                     BlogSphere
                 </Link>
 
+                                {/* Mobile Notification Bell */}
+
+                {token && (
+                    <Link
+                        to="/notifications"
+                        className="mobile-notification-link d-lg-none"
+                        onClick={closeProfileMenu}
+                        title="Notifications"
+                        aria-label={`Notifications, ${unreadCount} unread`}
+                    >
+                        <i className="bi bi-bell-fill"></i>
+
+                        {unreadCount > 0 && (
+                            <span className="notification-badge">
+                                {unreadCount > 99 ? "99+" : unreadCount}
+                            </span>
+                        )}
+                    </Link>
+                )}
+
                 {/* Mobile Navigation Button */}
 
                 <button
@@ -243,7 +263,7 @@ useEffect(() => {
 
 {/* Notifications */}
 
-<li className="nav-item">
+<li className="nav-item d-none d-lg-block">
 
     <Link
         to="/notifications"

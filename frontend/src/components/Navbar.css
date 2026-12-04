@@ -322,6 +322,65 @@
     border: 2px solid white;
 }
 
+/* =========================================
+   MOBILE NOTIFICATION BELL
+========================================= */
+
+.mobile-notification-link {
+    position: relative;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 42px;
+    height: 42px;
+
+    margin-left: auto;
+    margin-right: 8px;
+
+    color: #344054;
+    background: #f2efff;
+
+    border-radius: 50%;
+    text-decoration: none;
+
+    transition: all 0.3s ease;
+}
+
+.mobile-notification-link i {
+    font-size: 20px;
+}
+
+.mobile-notification-link:hover {
+    color: #6546e8;
+    background: #e8e1ff;
+}
+
+/* Mobile notification badge positioning */
+
+.mobile-notification-link .notification-badge {
+    top: 0;
+    right: 0;
+}
+
+/* Small mobile screens */
+
+@media (max-width: 480px) {
+
+    .mobile-notification-link {
+        width: 38px;
+        height: 38px;
+        margin-right: 6px;
+    }
+
+    .mobile-notification-link i {
+        font-size: 18px;
+    }
+
+}
+
+
 @media (max-width: 991px) {
 
     .custom-navbar {

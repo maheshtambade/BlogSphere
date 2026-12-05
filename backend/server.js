@@ -14,7 +14,7 @@ dotenv.config();
 const connectDB = require("./config/db");
 
 // Connect database
-connectDB();
+//connectDB();
 
 // Create Express application
 const app = express();

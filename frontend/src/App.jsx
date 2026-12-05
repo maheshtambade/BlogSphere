@@ -19,7 +19,7 @@ import CreateBlog from "./pages/CreateBlog";
 import EditBlog from "./pages/EditBlog";
 import BlogDetails from "./pages/BlogDetails";
 import MyBlogs from "./pages/MyBlogs";
-import NotFound from "./pages/Notfound";
+import NotFound from "./pages/NotFound";
 import SavedBlogs from "./pages/SavedBlogs";
 import DraftBlogs from "./pages/DraftBlogs";
 import Following from "./pages/Following";
